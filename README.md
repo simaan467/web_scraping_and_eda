@@ -23,6 +23,6 @@ https://books.toscrape.com
    python eda/analysis.py
 
 ## Insights
-- Most books fall between £10 and £40.
+- Most books fall between $10 and $40.
 - Three and Four star books dominate the dataset.
 - Higher rated books have slightly higher average prices.
